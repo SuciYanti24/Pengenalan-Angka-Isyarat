@@ -1,6 +1,5 @@
 # Sistem Pengenalan Angka SIBI (0–9) Real-Time Menggunakan Landmark MLP dan ROI CNN
-Suci Yanti
-Achmad Rizki Fachrudin
+
 
 Proyek ini merupakan implementasi sistem klasifikasi bahasa isyarat angka **Sistem Isyarat Bahasa Indonesia (SIBI) 0–9** secara *real-time* menggunakan webcam. Sistem ini membandingkan dua arsitektur *deep learning* berbasis **PyTorch** dan **MediaPipe Hands**:
 
